@@ -1,0 +1,5 @@
+# Site-specific Google-Extended preference for the public documentation host.
+# Other bot policies remain managed by Cloudflare.
+User-agent: Google-Extended
+Content-Signal: ai-train=yes, ai-input=yes
+Allow: /
