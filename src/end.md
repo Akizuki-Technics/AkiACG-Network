@@ -22,6 +22,8 @@
 | ID | 贡献 |
 | ------- | ------- |
 | 秋月站长@AkiACG | 站长。伟大无需多言。 |
+| [Chilor233](https://github.com/Chilor233) | 补充华为设备重置相关内容（[PR #1](https://github.com/Akizuki-Technics/AkiACG-Network/pull/1)）。 |
+| Tino | 小侦探。技术资料考证、重启说明勘误，补全 29 个原先空置的章节。 |
 
 **欢迎前往Github给本文提PR。**
 
